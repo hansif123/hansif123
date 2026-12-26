@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Mohammed Hansif 👋
 
-<!--
-**hansif123/hansif123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Data Science Engineer | Python Developer | AI Application Developer
 
-Here are some ideas to get you started:
+I'm an AI & Data Science Engineer passionate about building practical AI applications, intelligent software solutions and automation systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+- **Programming:** Python, SQL
+- **AI/ML:** Machine Learning, Deep Learning, LLMs
+- **Frameworks:** TensorFlow, PyTorch, LangChain
+- **Data:** Pandas, Data Processing, Data Analysis
+- **Tools:** Git, GitHub, Docker, Kubernetes
+- **Development:** REST APIs, AI Integration, Backend Development
+
+### 🚀 Areas of Interest
+
+- AI Application Development
+- Generative AI & LLM Integration
+- AI Agents and Workflow Automation
+- Machine Learning Model Development
+- API Development and Integration
+
+### 🎯 Currently Learning
+
+- Building and deploying AI applications
+- Large Language Models (LLMs)
+- AI Agents and Automation
+- Git and GitHub
+
+### 📫 Connect With Me
+
+- **Email:** hansif33ad@gmail.com
+- **Location:** United Arab Emirates
+
+I'm continuously learning, building projects and improving my development skills through hands-on experience.
